@@ -44,9 +44,9 @@ WatchFace({
       anim_path: 'anim',
       anim_prefix: 'anim',
       anim_ext: 'png',
-      anim_fps: 40,
+      anim_fps: 60,
       repeat_count: 0,
-      anim_size: 93,
+      anim_size: 146,
       anim_status: hmUI.anim_status.START
     })
   },
